@@ -104,6 +104,7 @@
             <tr style="background-color: lightgray; font-weight: bold;">
                 <td>الإجمالي</td>
                 <td></td>
+                <td></td>
                 <td>{{$qty_total}}</td>
                 <td>{{ number_format($total_amount, 2) }}</td>
             </tr>
